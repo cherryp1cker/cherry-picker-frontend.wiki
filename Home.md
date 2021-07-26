@@ -15,8 +15,8 @@
 4. 해당 이슈에 대하여 작업
 5. 작업 완료되면, `push` 한 뒤 Pull Request 생성. 이때, base 브랜치는 ~master~가 아닌 `dev`로
 
-> ## 번거롭더라도, 코드 리뷰를 꼭 진행하도록 해요
-> 코드 리뷰는 예의바르게, 객관적으로, 실질적인 대안을 제시할 수 있는 자리가 되도록 ([참고](https://elegantcoder.com/effective-code-review/))
+> ## 번거롭더라도, 함께 코드 리뷰를 꼭 진행하도록 해요
+> 코드 리뷰는 예의바르게, 객관적으로, 차분하게, 실질적인 대안을 제시할 수 있는 자리가 되도록 ([참고](https://elegantcoder.com/effective-code-review/))
 
 6. 해당 PR이 머지되면, 2번부터 다시 진행
 7. 스프린트가 완료될 때마다 `master`에 `dev`를 머지하고, 버전 업 Tagging
